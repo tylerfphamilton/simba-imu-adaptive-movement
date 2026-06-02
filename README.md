@@ -117,6 +117,7 @@ simba-imu-adaptive-movement/
     ├── bmi270.h
     └── bmi2_defs.h             ← BMI270 type definitions and register map
 ```
+---
 
 ## Build
 
