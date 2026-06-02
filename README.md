@@ -93,6 +93,7 @@ Cross-checks wheel encoder delta against accelerometer magnitude:
 
 ## Repository Structure
 
+```
 simba-imu-adaptive-movement/
 ├── README.md
 ├── rover/
@@ -108,15 +109,14 @@ simba-imu-adaptive-movement/
 │   ├── ESKF.h                  ← Error State Kalman Filter C++ template library
 │   ├── ESKF.cpp
 │   ├── Quaternion.h            ← quaternion math utilities
-│   └── utilities.h                ← shared type definitions
+│   └── utilities.h             ← shared type definitions
 └── bosch/
-├── bmi2.c                  ← Bosch BMI2 sensor driver
-├── bmi2.h
-├── bmi270.c                ← Bosch BMI270 specific driver
-├── bmi270.h
-└── bmi2_defs.h    ← BMI270 internal configuration blob (8192 bytes)
-
----
+    ├── bmi2.c                  ← Bosch BMI2 sensor driver
+    ├── bmi2.h
+    ├── bmi270.c                ← Bosch BMI270 specific driver
+    ├── bmi270.h
+    └── bmi2_defs.h             ← BMI270 type definitions and register map
+```
 
 ## Build
 
