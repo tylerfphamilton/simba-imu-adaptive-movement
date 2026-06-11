@@ -161,8 +161,6 @@ Cal Poly San Luis Obispo — Computer Engineering Capstone 2026
 | Name | Responsibility |
 |---|---|
 | Tyler Hamilton | Firmware, FPGA bring-up, IMU integration, ESKF, correction algorithm |
-| [Teammate] | [Responsibility] |
-| [Teammate] | [Responsibility] |
 
 ---
 
