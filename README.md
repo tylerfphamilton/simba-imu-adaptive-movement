@@ -158,10 +158,6 @@ The bitstream must be loaded before running the binary — the AXI IIC soft IP i
 
 Cal Poly San Luis Obispo — Computer Engineering Capstone 2026
 
-| Name | Responsibility |
-|---|---|
-| Tyler Hamilton | Firmware, FPGA bring-up, IMU integration, ESKF, correction algorithm |
-
 ---
 
 ## Acknowledgements
